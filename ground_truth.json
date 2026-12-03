@@ -1,0 +1,20 @@
+[
+  {
+    "image": "fiche_fr.png",
+    "lang": "fra",
+    "expected": {
+      "nom_entreprise": "TechNova SARL",
+      "matricule_fiscal": "1234567/A/M/000",
+      "adresse": "15 Rue Habib Bourguiba, 3000 Sfax, Tunisie"
+    }
+  },
+  {
+    "image": "fiche_ar.png",
+    "lang": "ara",
+    "expected": {
+      "nom_entreprise": "شركة النور للتجارة والتوزيع",
+      "matricule_fiscal": "7654321/B/A/000",
+      "adresse": "22 نهج الحرية، 1002 تونس، الجمهورية التونسية"
+    }
+  }
+]
